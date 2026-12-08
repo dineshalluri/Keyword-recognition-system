@@ -1,0 +1,12 @@
+torch
+torchaudio
+numpy
+sounddevice
+soundfile
+scikit-learn
+matplotlib
+tensorflow
+onnx
+onnx-tf
+tf2onnx
+PyQt6

@@ -1,0 +1,26 @@
+# Python virtual environments (never upload external packages)
+venv/
+ENV/
+env/
+
+# Python compilation cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Heavy Audio Training Data
+# (Audio datasets contain thousands of WAV files and should be stored separately, not on Git)
+data/
+
+# OS-specific files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE and Editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.workspace
